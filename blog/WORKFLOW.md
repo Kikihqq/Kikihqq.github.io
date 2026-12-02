@@ -50,6 +50,12 @@ original-notes: assets/original-notes.pdf
 
 ## 3. 配置“初始笔记”按钮
 
+### 暂时撤下文章与恢复展示
+
+在文章 `index.md` 的 YAML 中添加 `listed: false`，再运行构建，即可从首页卡片、博客列表和发布日历中隐藏该文章。正文、图片和生成页面都会保留，原网址仍可直接访问。
+
+恢复时删除 `listed: false`（或改为 `listed: true`），重新构建并自行提交、推送即可。
+
 - PDF：放进文章目录，并设置 `original-notes: assets/original-notes.pdf`。按钮在新标签页打开 PDF，由浏览器预览。
 - Markdown：设置 `original-notes: assets/original-notes.md`。构建时会在原稿旁生成 `original-notes.preview.html`，按钮打开排版后的阅读页，而不是源码；另有下载原始 Markdown 的入口。
 - Markdown 原稿的图片路径相对于原稿文件，例如 `![图](notes-images/figure.png)`，图片必须一起放入仓库。公式支持 `$...$` 和 `$$...$$`。

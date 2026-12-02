@@ -1,6 +1,7 @@
 ---
 title: InfiniSplatV1：面向大基线单目新视角合成的隐式高斯解码
 date: 2026-10-19
+listed: false
 description: InfiniSplat 单图前馈三维高斯泼溅学习笔记。
 category: PAPER NOTES
 topic: 3DV

@@ -1,6 +1,7 @@
 ---
 title: InfiniSplatV2：分析并改进面向任意视图的前馈式三维高斯泼溅
 date: 2026-10-22
+listed: false
 description: InfiniSplat v2 的双分支架构、几何对齐、大角度监督与学习式细化学习笔记。
 category: PAPER NOTES
 topic: 3DV

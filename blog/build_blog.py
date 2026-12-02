@@ -232,6 +232,7 @@ def main() -> None:
     if not sources:
         raise ValueError("未找到 posts/<文章名>/index.md，停止构建以避免清空列表")
     posts = [build_post(path) for path in sources]
+    posts = [post for post in posts if str(post.get("listed", "true")).lower() != "false"]
     posts.sort(key=lambda post: post["date_sort"], reverse=True)
     build_index(posts)
     update_home(posts)
